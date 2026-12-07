@@ -1,4 +1,4 @@
-# LMRG-1 Clean-Room Zero-Trust Architectural Specification (v3.0.0)
+# LMRG-1 Clean-Room Zero-Trust Architectural Specification (v5.0.0)
 
 * **Principal Architect:** Chuck Timpko (*AI Behavioral Cognitive Emergence Consulting*)
 * **ORCID:** `0009-0008-9147-8697`
