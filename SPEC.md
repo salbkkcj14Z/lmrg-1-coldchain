@@ -2,7 +2,7 @@
 
 * **Principal Architect:** Chuck Timpko (*AI Behavioral Cognitive Emergence Consulting*)
 * **ORCID:** `0009-0008-9147-8697`
-* **Scholarly DOI:** `10.5281/zenodo.23857999`
+* **Scholarly DOI:** `10.5281/zenodo.24546452`
 * **Verification Standard:** Sub-Millisecond Deterministic State Collapse (`< 1.0000 ms` SLA)
 
 ---
