@@ -3,8 +3,8 @@
 
 * **Author & Principal Architect:** Chuck Timpko — *Founder, AI Behavioral Cognitive Emergence Consulting*
 * **ORCID:** [0009-0008-9147-8697](https://orcid.org/0009-0008-9147-8697)
-* **Scholarly Record (Zenodo DOI):** [10.5281/zenodo.23857999](https://doi.org/10.5281/zenodo.23857999) *(Concept DOI: `10.5281/zenodo.23839307` | v1 DOI: `10.5281/zenodo.23839308`)*
-* **Live 5-Stack Cloud Console (Hugging Face):** [Salvattore369/crazy-scary-spooky-hilarious](https://huggingface.co/spaces/Salvattore369/crazy-scary-spooky-hilarious)
+* **Scholarly Record (Zenodo v5.0.0 DOI):** [10.5281/zenodo.24546452](https://doi.org/10.5281/zenodo.24546452) *(Concept DOI: `10.5281/zenodo.23839307`)*
+* **Live 9-Stack Cloud Console (Hugging Face):** [Salvattore369/lmrg-1](https://huggingface.co/spaces/Salvattore369/lmrg-1)
 * **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 ---
